@@ -1,11 +1,17 @@
+# Carpetas pesadas (Obligatorio ignorar)
+node_modules/
+.quartz-cache/
+public/
+
+# Archivos de sistema y basura
 .DS_Store
-.gitignore
-node_modules
-public
-prof
 tsconfig.tsbuildinfo
-.obsidian
-.quartz-cache
-private/
+
+# Archivos de entornos externos o configuraciones locales
 .replit
 replit.nix
+prof
+.obsidian/
+
+# Carpeta de seguridad (Para que no subas nada personal por error)
+private/
